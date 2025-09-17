@@ -1,0 +1,107 @@
+@media screen and (max-width: 769px){
+    #searchbar2{
+        font-size: 11pt;
+        padding-left: 2%;
+    }
+    .searchStyles{
+        height: 45px !important;
+    }
+    #searchBarContainerResponsive_search button{
+        height: 45px;
+    }
+    .containerResponsiveSearchContainer{
+        width: 100%;
+        padding-top: 2%;
+        padding-bottom: 2%;
+        padding-left: 3%;
+        padding-right: 3%;
+    }
+    #categoriesLabelResponsive{
+        font-weight: bolder;
+        padding-left: 4%;
+        color: var(--color_company_1);
+        font-size: 11pt;
+        margin-bottom: 2% !important;
+    }
+    #goBackResponsive{
+        display: none;
+    }
+    #searchBarContainerResponsive_search{
+        display: block;
+        margin: 2%;
+        margin-top: 6% !important;
+        margin-bottom: 6% !important;
+    }
+    .searchbar_div{
+        background: none;
+        padding: 0% !important;
+    }
+    #searchBarContainerResponsive{
+        width: 94%;
+        margin-left: 2%;
+    }
+    .searchbar_div input{
+        border: 1px solid #c2c2c2 !important;
+        border-top-left-radius: 10px;
+        border-bottom-left-radius: 10px;
+        border-top-right-radius: 0px;
+        border-bottom-right-radius: 0px;
+        padding-left: 2%;
+        border-right: none !important;
+        height: 30px;
+    }
+    .searchbar_div button{
+        height: 30px;
+        background:  #ebebeb !important;
+        border-top-right-radius: 10px;
+        border-bottom-right-radius: 10px;
+    }
+    .searchbar_div button i{
+        font-size: 12pt;
+    }
+    .containerResponsiveSearchContainer input{
+        width: 100%;
+        border-radius: 20px;
+        height: 40px;
+        padding-left: 2%;
+        padding-right: 2%;
+        border: 1px solid #9f9f9f;
+    }
+    .categoriesContainerResponsive{
+        padding-bottom: 60px;
+    }
+    .categoryResponsiveOption{
+        margin-left: 4%;
+        margin-right: 4%;
+        padding-left: 2%;
+        padding-right: 2%;
+        display: flex;
+        justify-content: space-between;
+        padding-top: 2%;
+        padding-bottom: 2%;
+        align-items: center;
+        border-radius: 10px;
+        margin-bottom: 2%;
+    }
+    .containerGroupsResponsive{
+        padding-left: 4%;
+        padding-right: 4%;
+        display: none;
+    }
+    .containerGroupsResponsiveOption, .containerGroupsResponsiveVerTodo{
+        margin-bottom: 2%;
+        border-radius: 10px;
+        padding-top: 2%;
+        padding-bottom: 2%;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding-left: 2%;
+        padding-right: 2%;
+    }
+    .containerGroupsResponsiveVerTodo{
+        font-weight: bolder;
+        background: none;
+    }
+}/* CSS Document */
+
